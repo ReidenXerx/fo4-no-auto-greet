@@ -1,0 +1,80 @@
+{
+  "mod": "NoAutoGreet",
+  "name": "No Auto-Greet - Traders Wait Until You Talk",
+  "version": "0.2.1",
+  "author": "DuduPhudu",
+  "nexus": 109527,
+  "pages": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "text": [
+        "# No Auto-Greet",
+        "Traders stop opening a conversation, or calling out to you, when you walk past. They wait until you press Talk.",
+        "",
+        "## What it changes",
+        "- **Traders only**: who counts, see [[traders]]",
+        "- **Everyone else is vanilla**: companions, quest NPCs, settlers and guards greet you as before",
+        "- **Quests are untouched**: scenes where someone stops you still play, see [[how]]",
+        "",
+        "## Also",
+        "- [[compat]]: what you need, and removing it"
+      ]
+    },
+    {
+      "id": "traders",
+      "title": "Who counts as a trader",
+      "text": [
+        "# Traders",
+        "Anyone in a faction with a merchant container: the faction the game opens barter from.",
+        "",
+        "- Diamond City's and Goodneighbor's shopkeepers",
+        "- The doctors",
+        "- Traveling merchants",
+        "- Far Harbor's and Nuka-World's traders",
+        "- Every settler you assign to a shop",
+        "- Traders from other mods",
+        "",
+        "# Left alone",
+        "Anyone who is or has been your companion greets you as in the vanilla game, even if they also trade.",
+        "",
+        "How it works: see [[how]]."
+      ]
+    },
+    {
+      "id": "how",
+      "title": "How it works",
+      "text": [
+        "# The greeting",
+        "In the vanilla game a trader starts talking to you, camera and all, the moment you come within about 2.5 m where they can see you, and calls out a hello as you pass their stall.",
+        "",
+        "The game decides in one place, for each nearby NPC, whether they greet you by themselves. For a trader, this mod skips that step.",
+        "",
+        "# What still works",
+        "- Pressing Talk opens their conversation as always.",
+        "- Scripted scenes where a quest has someone stop you use a separate path and still play.",
+        "",
+        "Back to the [[overview]]."
+      ]
+    },
+    {
+      "id": "compat",
+      "title": "Requirements and removal",
+      "text": [
+        "# Needs",
+        "- F4SE",
+        "- Runtime Database",
+        "- Fallout 4 1.10.163 or the Anniversary Edition 1.11.x",
+        "",
+        "# No plugin",
+        "One F4SE DLL: no plugin file, no scripts, no load-order slot. Safe to add or remove mid-game.",
+        "",
+        "# Log",
+        "Documents\\My Games\\Fallout4\\F4SE\\NoAutoGreet.log says whether it hooked and how many trader factions it found.",
+        "",
+        "# Credits",
+        "- DuduPhudu: the mod."
+      ]
+    }
+  ]
+}

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1 (2026-12-20)
+
+- Added: an in-game manual for Wiki Framework (press F1 with Wiki Framework installed).
+
 ## 0.2.0 (2026-09-28)
 
 - **Traders only.** Traders no longer open a conversation or call out a hello on their own; they

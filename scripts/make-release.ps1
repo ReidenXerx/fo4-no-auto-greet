@@ -41,6 +41,11 @@ $docs = Join-Path $stage 'Docs\NoAutoGreet'
 New-Item -ItemType Directory -Force $docs | Out-Null
 foreach ($doc in 'LICENSE', 'README.md', 'CHANGELOG.md') { Copy-Item (Join-Path $root $doc) $docs -Force }
 
+# The Wiki Framework manual (owner 12-03: every mod ships one): wiki\*.json -> WikiFramework\.
+$wiki = Join-Path $stage 'WikiFramework'
+New-Item -ItemType Directory -Force $wiki | Out-Null
+Copy-Item (Join-Path $root 'wiki\*.json') $wiki -Force
+
 # The installer (nexus-tools/docs/FOMOD-STANDARD.md, mandatory from this release on): written from what the stage holds.
 python (Join-Path $root 'tools\fomod_pack.py') $stage $version
 if ($LASTEXITCODE) { throw 'tools\fomod_pack.py refused - nothing was packed.' }
